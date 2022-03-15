@@ -69,14 +69,7 @@ _**Acceptance Criteria**_
 
 - [ ] As a logged in user I want to be able to delete a post that I have created.
 - [ ] In the post container I will be able to click a button to delete a post.
-
-
-
-* **Delete Post**: As a logged in user I want to be able to delete a post that I have previously created.
-  * In the Post View menu dropdown:
-    * I will be able to click a button to delete a post
-    * I will receive a confirmation message before actually deleting the post
-      * So I have the option to remove a post that I no longer want to be on the site
+- [ ] I will receive a confirmation message before actually deleting the post.
 
 ## Feed
 * **View Feed**: As a logged in user I want to be able to view the images/posts from users that I follow. I would like the ability to continuously scroll through these posts.
