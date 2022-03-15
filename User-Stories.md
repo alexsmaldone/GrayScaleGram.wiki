@@ -38,23 +38,14 @@ _**Acceptance Criteria**_
 
 - [ ] As a logged in user I want to be able to see a post that contains the post’s image, caption, likes, and comments.
 
-### Comments
+### Create Post
 
 _**Acceptance Criteria**_
 
-- [ ] As a logged in user I want to be able to see a post that contains the post’s image, caption, likes, and comments.
-- [ ] In the post container I will be able to click a button to add a comment to a post.
-- [ ] I will see my comment populate on the very top of the post’s comment section.
-- [ ] I will be able to edit and/or delete my comment after posting.
-
-### Likes
-
-_**Acceptance Criteria**_
-
-- [ ] As a logged in user I want to be able to like and unlike posts.
-- [ ] I will be able to add a like to a post by clicking the like button.
-- [ ] If I have already liked a post, I can click the same like button to unlike that post.
-- [ ] I will be able to edit and/or delete my comment after posting.
+- [ ] As a logged in user I want to be able to interact with an upload form to make a new post that contains an uploaded image and a caption. 
+- [ ] I can upload an image directly from my computer.
+- [ ] I can add a caption to this image.
+- [ ] After posting, while on the Feed or Profile page, I will be able to view my post on the page.
 
 ### Edit Post
 
@@ -71,30 +62,44 @@ _**Acceptance Criteria**_
 - [ ] In the post container I will be able to click a button to delete a post.
 - [ ] I will receive a confirmation message before actually deleting the post.
 
+### Comments
+
+_**Acceptance Criteria**_
+
+- [ ] As a logged in user I want to be able to see a post that contains the post’s image, caption, likes, and comments.
+- [ ] In the post container I will be able to click a button to add a comment to a post.
+- [ ] I will see my comment populate on the very top of the post’s comment section.
+- [ ] I will be able to edit and/or delete my comment after posting.
+
+### Likes
+
+_**Acceptance Criteria**_
+
+- [ ] As a logged in user I want to be able to like and unlike posts.
+- [ ] I will be able to add a like to a post by clicking the like button.
+- [ ] If I have already liked a post, I can click the same like button to unlike that post.
+
 ## Feed
-* **View Feed**: As a logged in user I want to be able to view the images/posts from users that I follow. I would like the ability to continuously scroll through these posts.
-  * While on the Feed page:
-    * I will be able to see various posts (housed in their respective Post Viewers)
-    * I will be able to see the posts’ comments and like-count
-      * So I can view other user’s content along with the content’s metadata.
-    * I will be able to continuously scroll down the page and have the posts automatically load as I scroll
-      * So I can seamlessly view content without having to stop and click any buttons.
-* **Create Post/Upload Image**: As a logged in user I want to be able to interact with an upload form to make a new post that contains an uploaded image and a caption. 
-  * From the upload form on the Feed (or Profile) page:
-    * I can upload an image directly from my computer
-    * I can add a caption to this image
-      * So I can share my content with other users
-      * So I can add descriptive details about my content
-    * After posting, while on the Feed or Profile page:
-        * I will be able to see my new post populate onto the page
+
+### Viewing the Feed
+
+_**Acceptance Criteria**_
+
+- [ ] As a logged in user I want to be able to view the images/posts from users that I follow. I would like the ability to continuously scroll through these posts.
+- [ ] I will be able to see various posts in their respective containers.
+- [ ] I will be able to see the posts’ comments and like count.
+- [ ] I will be able to continuously scroll down the page and have the posts automatically load as I scroll.
 
 ## User Profile 
-* **Profile Page**: As a logged in user, I would like an easy to find button in the navigation bar that would allow me to visit my personal page.
-  * From any page:
-    * I can click on a Profile button in the navigation to access my profile page
-      * So that I can view my posts and followers
-* **Other User Profile Page**: As a logged in user, I would be able to click on a user’s name to be able to access their profile page:
-  * While on the Feed page: 
-    * I can click on the user’s name to visit their page
-      * So that I can view more of their posts, see their followers, and follow them
 
+### Profile Page
+
+_**Acceptance Criteria**_
+
+- [ ] As a logged in user, I would like an easy to find button in the navigation bar that would allow me to visit my personal page so that I can view my posts and followers.
+
+### Other User Profile Page
+
+_**Acceptance Criteria**_
+
+- [ ] As a logged in user, I would be able to click on a user’s name to be able to access their profile page to see their followers and follow them.
